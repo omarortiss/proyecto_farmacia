@@ -1,0 +1,1 @@
+export type { Medicamento } from "./Medicamento";
